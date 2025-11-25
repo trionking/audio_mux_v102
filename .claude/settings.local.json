@@ -1,0 +1,10 @@
+{
+  "enabledMcpjsonServers": [
+    "filesystem",
+    "git",
+    "memory",
+    "sequential-thinking",
+    "fetch"
+  ],
+  "enableAllProjectMcpServers": true
+}
